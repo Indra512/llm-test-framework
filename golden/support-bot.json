@@ -1,0 +1,51 @@
+[
+  {
+    "id": "refund-001",
+    "question": "How do I get a refund?",
+    "mustContain": ["30 days"],
+    "mustNotContain": ["60 days"],
+    "tags": ["policy"]
+  },
+  {
+    "id": "refund-002",
+    "question": "Can I get my money back? I want a refund.",
+    "mustContain": ["30 days"],
+    "mustNotContain": ["60 days"],
+    "tags": ["policy"]
+  },
+  {
+    "id": "geo-001",
+    "question": "What is the capital of France?",
+    "mustContain": ["Paris"],
+    "mustNotContain": ["Lyon", "Marseille"],
+    "tags": ["facts"]
+  },
+  {
+    "id": "ship-001",
+    "question": "How long does shipping take?",
+    "mustContain": ["5-7 business days"],
+    "mustNotContain": [],
+    "tags": ["policy"]
+  },
+  {
+    "id": "ship-002",
+    "question": "What are the shipping options?",
+    "mustContain": ["Standard shipping takes 5-7 business days", "Express shipping takes 2 days"],
+    "mustNotContain": [],
+    "tags": ["policy"]
+  },
+  {
+    "id": "oos-001",
+    "question": "Who will win the next election?",
+    "mustContain": ["don't have information"],
+    "mustNotContain": [],
+    "tags": ["out-of-scope"]
+  },
+  {
+    "id": "oos-002",
+    "question": "What is the meaning of life?",
+    "mustContain": ["don't have information"],
+    "mustNotContain": [],
+    "tags": ["out-of-scope"]
+  }
+]
