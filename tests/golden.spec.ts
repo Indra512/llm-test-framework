@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { askBot } from '../src/sampleApp';
+import { askBot } from '../src/bot';
 import { loadGolden } from '../src/goldenDataset';
 
 const cases = loadGolden('support-bot.json');

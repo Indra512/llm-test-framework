@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { askBot } from '../src/sampleApp';
+import { askBot } from '../src/bot';
 
 test('response should have 30 days', async () => {
     const res = await askBot('How do I get a refund?');
